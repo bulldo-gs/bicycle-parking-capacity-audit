@@ -4,6 +4,8 @@ Dans le secteur Homme de Fer à Strasbourg, l’extrait OpenStreetMap du **2 dé
 
 [Ouvrir la requête dans Overpass Turbo](https://overpass-turbo.eu/?Q=%7B%7Bdata%3Aoverpass%2Cserver%3Dhttps%3A%2F%2Fmaps.vk.com%2Fosm%2Ftools%2Foverpass%2Fapi%2F%7D%7D%0A%2F%2F+Strasbourg%2C+secteur+Homme+de+Fer.+Limites+fixes%2C+pas+toute+la+ville.%0A%2F%2F+CSV+et+fiche+de+calcul+%3A+https%3A%2F%2Fgithub.com%2Fbulldo-gs%2Fbicycle-parking-capacity-audit%0A%5Bout%3Ajson%5D%5Btimeout%3A20%5D%3B%0Anwr%5B%22amenity%22%3D%22bicycle_parking%22%5D%2848.5810%2C7.7430%2C48.5845%2C7.7500%29%3B%0Aout+center%3B%0A&C=48.58275%3B7.7465%3B16) et cliquer sur **Exécuter / Run**. Les données actuelles peuvent avoir évolué. [Télécharger le classeur pour Google Sheets, LibreOffice ou Excel](https://github.com/bulldo-gs/bicycle-parking-capacity-audit/releases/download/v1.0.0/controle-capacite.xlsx). Le [CSV daté](strasbourg.csv) contient la valeur brute du tag et un lien vers chaque objet.
 
+[Ouvrir la carte sur uMap](https://umap.openstreetmap.fr/fr/map/stationnement-velo-a-strasbourg-autour-de-la-place_1493022). La couche orange signale l’emplacement sans capacité renseignée. Chaque repère renvoie à son objet OpenStreetMap.
+
 ## Atelier pour une association vélo
 
 1. Dans **Bilan**, comparer le nombre d’objets au sous-total des places déclarées. Chaque objet peut représenter plusieurs places. Cet inventaire inclut tous les accès et types de stationnement du secteur. Des équipements peuvent manquer, être décrits deux fois ou avoir changé. Le sous-total décrit les valeurs cartographiées et ne donne pas le nombre de places libres.
